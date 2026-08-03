@@ -1,0 +1,8 @@
+v_max = 72.4548 cm/min
+A147 = 76 cm/min，偏差 = -3.5452 (-4.66%)
+max_rise_slope = 2.7391992363159083
+max_fall_slope = 0.8658131468998048
+dwell_150_190 = 105.71885760685424
+over_217_time = 77.870853161248
+peak_temp = 240.0
+feasible = True

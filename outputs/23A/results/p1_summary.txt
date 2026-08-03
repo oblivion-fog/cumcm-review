@@ -1,0 +1,4 @@
+N=1745
+annual_eta=0.6089
+annual_power_MW=37.2987
+annual_unit=0.5937
