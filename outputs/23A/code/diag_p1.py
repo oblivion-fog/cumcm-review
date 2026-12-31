@@ -4,11 +4,9 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from optics import (heliostat_normal, frame_from_normal, sample_points,
                     cosine_efficiency, atmospheric, shadow_blocking)
-from utils import load_attachment, build_adjacency
+from utils import ATT, load_attachment, build_adjacency
 from solar import solar_angles, MONTH_DAYS, TIMES
 
-BASE = r'C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述'
-ATT = os.path.join(BASE, r'23A/2023 国赛A题（本科生题）/附件.xlsx')
 xy = load_attachment(ATT)
 N = xy.shape[0]
 centers = np.zeros((N,3)); centers[:,:2]=xy; centers[:,2]=4.0

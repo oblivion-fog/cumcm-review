@@ -24,9 +24,9 @@ plt.rcParams["figure.dpi"] = 110
 # 路径常量（相对本文件定位，保证从任意目录运行都可找到数据）
 # ----------------------------------------------------------------------------
 _HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(_HERE, "..", ".."))  # outputs/22C 的上两级 -> 评述
+ROOT = os.path.abspath(os.path.join(_HERE, "..", "..", ".."))
 # 数据文件位置（在「评述/22C/C题 ...」下）
-DATA_DIR = r"C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\22C\C题 古代玻璃制品的成分析与鉴别"
+DATA_DIR = os.path.join(ROOT, "22C", "C题 古代玻璃制品的成分析与鉴别")
 XLSX = os.path.join(DATA_DIR, "附件.xlsx")
 
 CODE_DIR = _HERE

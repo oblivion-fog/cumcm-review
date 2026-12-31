@@ -1,8 +1,7 @@
 import numpy as np, time, importlib, optics, utils
 importlib.reload(optics); importlib.reload(utils)
 from optics import compute_field
-from utils import load_attachment
-ATT = r'C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述/23A/2023 国赛A题（本科生题）/附件.xlsx'
+from utils import ATT, load_attachment
 xy = load_attachment(ATT); N = xy.shape[0]
 TOWER = np.array([0., 0., 80.]); W = H = 6.0; Z = 4.0
 centers = np.zeros((N, 3)); centers[:, :2] = xy; centers[:, 2] = Z

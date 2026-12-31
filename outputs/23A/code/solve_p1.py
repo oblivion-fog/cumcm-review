@@ -17,12 +17,9 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from optics import compute_field
-from utils import load_attachment, save_tables_csv, plot_layout, plot_efficiency_bars
+from utils import BASE, ATT, load_attachment, save_tables_csv, plot_layout, plot_efficiency_bars
 
 # ----- 路径 -----
-BASE = r'C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述'
-ATT = os.path.join(BASE, r'23A/2023 国赛A题（本科生题）/附件.xlsx')
-RES = os.path.join(BASE, r'output/23A/results'.replace('output/23A', 'outputs/23A'))
 RES = os.path.join(BASE, r'outputs/23A/results')
 FIG = os.path.join(BASE, r'outputs/23A/figures')
 os.makedirs(RES, exist_ok=True)

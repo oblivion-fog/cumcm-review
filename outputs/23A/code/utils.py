@@ -2,6 +2,8 @@
 utils.py
 辅助函数：邻接矩阵、结果读写、绘图。
 """
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -11,6 +13,10 @@ import matplotlib.pyplot as plt
 plt.rcParams['font.sans-serif'] = ['Microsoft YaHei', 'SimSun', 'Source Han Serif SC',
                                    'DejaVu Sans']
 plt.rcParams['axes.unicode_minus'] = False
+
+
+BASE = Path(__file__).resolve().parents[3]
+ATT = BASE / "23A" / "2023 国赛A题（本科生题）" / "附件.xlsx"
 
 
 def build_adjacency(centers, widths, adj_radius):
