@@ -2,7 +2,7 @@
 """
 把三篇评述 Markdown 草稿转成 Word 文档：第一页封面（参照 模板.docx），
 其后为正文。用法：
-    python build_review_docx.py <md路径> <输出docx路径> <题目> <时间>
+    python build_review_docx.py <md路径> <输出docx路径> <题目> <参考论文编号>
 """
 import re
 import sys
@@ -13,8 +13,8 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-TEAM = '集训16队'
-MEMBERS = [('张天意', '25010730'), ('曹圆圆', '25080206'), ('王意元', '25080931')]
+TEAM = '待填写'
+MEMBERS = [(f'队员{i}', '学号待填写') for i in range(1, 4)]
 
 
 def set_run_font(run, name='微软雅黑', size=None, bold=None, color=None):

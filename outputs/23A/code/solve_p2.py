@@ -21,9 +21,8 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from design import mirror_efficiency, greedy_select, FULL_TIMES, RATED_kW
 from layout import radial_field
-from utils import plot_layout
+from utils import BASE, plot_layout
 
-BASE = r'C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述'
 RES_DIR = os.path.join(BASE, 'outputs/23A/results')
 FIG_DIR = os.path.join(BASE, 'outputs/23A/figures')
 XLSX = os.path.join(BASE, '23A/2023 国赛A题（本科生题）/result2.xlsx')

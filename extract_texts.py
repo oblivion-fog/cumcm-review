@@ -2,8 +2,8 @@ import os, glob, sys
 from pdfplumber import open as pdf_open
 from docx import Document
 
-SRC = r"C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述"
-OUT = r"C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs"
+SRC = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(SRC, "outputs")
 
 mapping = {
     "20A": [

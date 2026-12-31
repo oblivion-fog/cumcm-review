@@ -5,3 +5,6 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# 本地虚拟环境
+.venv/

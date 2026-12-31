@@ -1,9 +1,9 @@
 import numpy as np, time, sys
 sys.path.insert(0, '.')
 from optics import compute_field
-from utils import load_attachment, build_adjacency
+from utils import ATT, load_attachment, build_adjacency
 
-xy = load_attachment(r'C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述/23A/2023 国赛A题（本科生题）/附件.xlsx')
+xy = load_attachment(ATT)
 xy = xy[:120]  # 小子集快速验证
 centers = np.zeros((len(xy), 3))
 centers[:, 0] = xy[:, 0]

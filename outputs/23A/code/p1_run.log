@@ -1,72 +1,72 @@
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 25928 (\N{CJK UNIFIED IDEOGRAPH-6548}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 25928 (\N{CJK UNIFIED IDEOGRAPH-6548}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 29575 (\N{CJK UNIFIED IDEOGRAPH-7387}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 29575 (\N{CJK UNIFIED IDEOGRAPH-7387}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 24180 (\N{CJK UNIFIED IDEOGRAPH-5E74}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 24180 (\N{CJK UNIFIED IDEOGRAPH-5E74}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 20809 (\N{CJK UNIFIED IDEOGRAPH-5149}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 20809 (\N{CJK UNIFIED IDEOGRAPH-5149}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 23398 (\N{CJK UNIFIED IDEOGRAPH-5B66}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 23398 (\N{CJK UNIFIED IDEOGRAPH-5B66}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 21508 (\N{CJK UNIFIED IDEOGRAPH-5404}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 21508 (\N{CJK UNIFIED IDEOGRAPH-5404}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 37327 (\N{CJK UNIFIED IDEOGRAPH-91CF}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 37327 (\N{CJK UNIFIED IDEOGRAPH-91CF}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 20313 (\N{CJK UNIFIED IDEOGRAPH-4F59}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 20313 (\N{CJK UNIFIED IDEOGRAPH-4F59}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 24358 (\N{CJK UNIFIED IDEOGRAPH-5F26}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 24358 (\N{CJK UNIFIED IDEOGRAPH-5F26}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 38452 (\N{CJK UNIFIED IDEOGRAPH-9634}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 38452 (\N{CJK UNIFIED IDEOGRAPH-9634}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 24433 (\N{CJK UNIFIED IDEOGRAPH-5F71}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 24433 (\N{CJK UNIFIED IDEOGRAPH-5F71}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 36974 (\N{CJK UNIFIED IDEOGRAPH-906E}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 36974 (\N{CJK UNIFIED IDEOGRAPH-906E}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 25377 (\N{CJK UNIFIED IDEOGRAPH-6321}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 25377 (\N{CJK UNIFIED IDEOGRAPH-6321}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 25130 (\N{CJK UNIFIED IDEOGRAPH-622A}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 25130 (\N{CJK UNIFIED IDEOGRAPH-622A}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 26029 (\N{CJK UNIFIED IDEOGRAPH-65AD}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 26029 (\N{CJK UNIFIED IDEOGRAPH-65AD}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 22823 (\N{CJK UNIFIED IDEOGRAPH-5927}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 22823 (\N{CJK UNIFIED IDEOGRAPH-5927}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 27668 (\N{CJK UNIFIED IDEOGRAPH-6C14}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 27668 (\N{CJK UNIFIED IDEOGRAPH-6C14}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 36879 (\N{CJK UNIFIED IDEOGRAPH-900F}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 36879 (\N{CJK UNIFIED IDEOGRAPH-900F}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 23556 (\N{CJK UNIFIED IDEOGRAPH-5C04}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 23556 (\N{CJK UNIFIED IDEOGRAPH-5C04}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:100: UserWarning: Glyph 21453 (\N{CJK UNIFIED IDEOGRAPH-53CD}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:100: UserWarning: Glyph 21453 (\N{CJK UNIFIED IDEOGRAPH-53CD}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 38382 (\N{CJK UNIFIED IDEOGRAPH-95EE}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 38382 (\N{CJK UNIFIED IDEOGRAPH-95EE}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 39064 (\N{CJK UNIFIED IDEOGRAPH-9898}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 39064 (\N{CJK UNIFIED IDEOGRAPH-9898}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 38236 (\N{CJK UNIFIED IDEOGRAPH-955C}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 38236 (\N{CJK UNIFIED IDEOGRAPH-955C}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 22330 (\N{CJK UNIFIED IDEOGRAPH-573A}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 22330 (\N{CJK UNIFIED IDEOGRAPH-573A}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 20463 (\N{CJK UNIFIED IDEOGRAPH-4FEF}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 20463 (\N{CJK UNIFIED IDEOGRAPH-4FEF}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 35270 (\N{CJK UNIFIED IDEOGRAPH-89C6}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 35270 (\N{CJK UNIFIED IDEOGRAPH-89C6}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 22270 (\N{CJK UNIFIED IDEOGRAPH-56FE}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 22270 (\N{CJK UNIFIED IDEOGRAPH-56FE}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 22612 (\N{CJK UNIFIED IDEOGRAPH-5854}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 22612 (\N{CJK UNIFIED IDEOGRAPH-5854}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 22312 (\N{CJK UNIFIED IDEOGRAPH-5728}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 22312 (\N{CJK UNIFIED IDEOGRAPH-5728}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 20013 (\N{CJK UNIFIED IDEOGRAPH-4E2D}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 20013 (\N{CJK UNIFIED IDEOGRAPH-4E2D}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 24515 (\N{CJK UNIFIED IDEOGRAPH-5FC3}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 24515 (\N{CJK UNIFIED IDEOGRAPH-5FC3}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 21560 (\N{CJK UNIFIED IDEOGRAPH-5438}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 21560 (\N{CJK UNIFIED IDEOGRAPH-5438}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
-C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述\outputs\23A\code\utils.py:81: UserWarning: Glyph 25910 (\N{CJK UNIFIED IDEOGRAPH-6536}) missing from font(s) DejaVu Sans.
+.\outputs\23A\code\utils.py:81: UserWarning: Glyph 25910 (\N{CJK UNIFIED IDEOGRAPH-6536}) missing from font(s) DejaVu Sans.
   fig.savefig(path, dpi=120, bbox_inches='tight')
 [P1] 镜数=1745，塔位=[ 0.  0. 80.]，镜尺寸=6.0x6.0，安装高=4.0
   step 1/60 D=306 ST=9.0 done
@@ -83,5 +83,5 @@ C:\Users\miwus\Desktop\0学习资料\un study\2Math Model\lesson resource\评述
   单位面积年功率        = 0.6254 kW/m2
   总镜面面积            = 62820.0 m2
 
-[P1] 已写入 C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述\outputs/23A/results\p1_monthly_annual.csv
-[P1] 已写入 C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述\outputs/23A/figures\p1_efficiency_components.png , C:/Users/miwus/Desktop/0学习资料/un study/2Math Model/lesson resource/评述\outputs/23A/figures\p1_layout.png
+[P1] 已写入 .\outputs/23A/results\p1_monthly_annual.csv
+[P1] 已写入 .\outputs/23A/figures\p1_layout.png
